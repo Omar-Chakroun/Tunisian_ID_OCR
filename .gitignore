@@ -35,9 +35,12 @@ env/
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
+media/
 /media
 /staticfiles
 /static
+te9et_taarif_backend/media/
+te9et_taarif_backend/media/*
 
 # Environment variables
 .env
@@ -58,6 +61,18 @@ db.sqlite3-journal
 htmlcov/
 .tox/
 .hypothesis/
+
+# All Image Files (except project assets)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+*.tiff
+*.ico
+!te9et_taarif_frontend/taarif-frontend/public/*.svg
+!te9et_taarif_frontend/taarif-frontend/src/assets/*.svg
 
 # Personal test files
 carte_ident.jpeg
